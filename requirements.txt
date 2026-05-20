@@ -1,0 +1,8 @@
+flask>=3.0
+python-dotenv
+rembg[cpu]
+onnxruntime
+Pillow
+vtracer
+requests
+gunicorn

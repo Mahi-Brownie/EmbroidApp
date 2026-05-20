@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmbroidApp</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Choose your picture</h1>
+    <div id="upload-area">
+        <input type="file" id="file-input" accept=".jpg,.jpeg,.png,.svg" hidden>
+        <button type="button" id="choose-btn">Choose image</button>
+        <button type="button" id="convert-btn">Convert to embroidery</button>
+        <div id="spinner" hidden aria-hidden="true"></div>
+        <div id="error-msg" hidden></div>
+        <div id="preview-container" hidden>
+            <img id="preview-img" alt="Preview of selected image">
+        </div>
+        <div id="success-msg" hidden>Your embroidery file is ready! If the download didn't start, click the button below.</div>
+        <button type="button" id="download-again-btn" hidden>Download again</button>
+        <p id="machine-instructions" hidden>Copy this file to a USB stick and plug it into your embroidery machine.</p>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
